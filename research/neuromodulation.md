@@ -2,23 +2,23 @@ Many disorders of the nervous system come down to nerves sending the wrong signa
 
 The tools we have to correct those signals each carry a cost. Drugs act on the whole body. Implanted electrical stimulators are precise, but they require surgery. Electrodes on the skin need no surgery, but they cannot reach a deep nerve without also stimulating everything above it.
 
-Focused ultrasound offers a different trade. Sound waves pass through skin and muscle and can be concentrated on a spot a few millimetres wide, centimetres below the surface. Our lab studies how that focused energy changes nerve activity, and builds the imaging needed to deliver it reliably.
+Focused ultrasound offers an alternative. Sound waves pass through skin and muscle and can be concentrated on a spot a few millimetres wide, centimetres below the surface. Our lab studies how that focused energy can change neural activity, and builds the imaging needed to deliver it reliably.
 
 ![Focused ultrasound concentrates sound energy on a small target deep in the body, without surgery.](media/research/neuromodulation-web.png)
 
 ## Can sound switch on a nerve?
 
-The first question was whether it works at all in a living animal.
+The first question was whether it works in vivo.
 
-Aiming focused ultrasound at the sciatic nerve of a mouse, through intact skin, produced electrical activity in the muscle that nerve controls, and a visible twitch of the leg. Cutting the nerve below the target made the response disappear, which confirmed that the nerve itself was carrying the signal. The responses matched those from conventional electrical stimulation in size and timing, and the nerve and surrounding tissue showed no damage ([Downs et al., *Physics in Medicine and Biology*](https://doi.org/10.1088/1361-6560/aa9fc2)).
+Aiming FUS at the sciatic nerve of a mouse, through intact skin, produced electrical activity in the muscle that nerve controls, and a visible twitch of the leg. Sectioning the nerve below the target made the response disappear, which confirmed that the nerve itself was carrying the signal. The responses matched those from conventional electrical stimulation in size and timing, and the nerve and surrounding tissue showed no damage ([Downs et al., *Physics in Medicine and Biology*](https://doi.org/10.1088/1361-6560/aa9fc2)).
 
 ## A push you can measure
 
-Ultrasound does several things to tissue at once. It pushes on it, it warms it, and it can set tiny gas pockets vibrating. To use it safely, you need to know which of these is doing the work.
+Ultrasound does several things to tissue at once. It displaces it, it heats it, and it can set tiny gas pockets cavitating. To use it safely, you need to know which of these is doing the work.
 
-So we watched the nerve itself. Filming at thousands of frames per second while the focused ultrasound was on, we measured how far the nerve moved with each pulse. Two things stood out. Nothing happened in the muscle until the nerve had been pushed about 18 micrometres, less than the width of a hair. Beyond that point, a bigger push gave a bigger response ([Lee et al., *IEEE Transactions on Medical Imaging*](https://doi.org/10.1109/TMI.2020.2992498)).
+So we watched the nerve itself. Imaging at thousands of frames per second while the focused ultrasound was on, we measured how far the nerve moved with each pulse. Two things stood out. Nothing happened in the muscle until the nerve had been pushed about 18 micrometres, less than the width of a hair. Beyond that point, a bigger push gave a bigger response ([Lee et al., *IEEE Transactions on Medical Imaging*](https://doi.org/10.1109/TMI.2020.2992498)).
 
-> What matters is how far the nerve moves, not what the machine is set to.
+> What matters is how far the nerve moves, not what pressure we sent.
 
 Temperature turned out to matter as well. Warmer tissue moved more, and showed more bubble activity, under exactly the same ultrasound exposure ([McCune et al., *IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control*](https://doi.org/10.1109/TUFFC.2023.3280455)). The setting on the device, in other words, is a poor guide to what the nerve experiences.
 
@@ -52,12 +52,17 @@ Using ultrasound to image blood flow in the brain, we mapped how the cortex of a
 
 This is where our two research areas meet: one ultrasound beam delivers the treatment, and another reads out its effect on the brain.
 
-## What we want to find out next
+## Next: the brain itself
 
-We are working toward treatments that are dosed by what the tissue experiences, and confirmed by their effect on the nervous system.
+Everything above was learned on nerves in the arm and leg, where the target is close to the surface and easy to reach. They were the proving ground. On them we showed that the dose can be measured as tissue displacement, delivered under image guidance, and confirmed by its effect on brain activity.
 
-- Which effect of ultrasound matters most, and under what conditions?
-- Can live imaging make each treatment as reliable as the last?
-- Can a brief, non-invasive treatment of a nerve give lasting relief from pain?
+The larger goal is to bring that same approach to the brain.
+
+The brain raises the stakes. The skull bends and weakens the beam on its way in. The targets sit deeper and are smaller. And the effect has to be read out from the very tissue being treated. These are the questions we are now set up to ask:
+
+- Can we measure how far brain tissue moves during FUS, and use that displacement to dose brain neuromodulation the way we did for nerves?
+- How much does the skull change what reaches the target, and can imaging account for it as the treatment is delivered?
+- What does FUS do to the brain's blood vessels and to the coupling between neurons and blood flow, and can [our vascular imaging](research.html?id=brain-imaging) show it at the scale of single vessels?
+- Can this become a non-invasive, image-guided way to treat neurological disorders?
 
 *Much of the work described here was carried out during Dr. Lee's training at Columbia University, with the collaborators named on each paper.*
